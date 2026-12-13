@@ -1,0 +1,233 @@
+VYRA VERIFIED BACKEND LAYOUT PLATFORM DELIVERY
+ZIP filename: VYRA-VERIFIED-BACKEND-LAYOUT-PLATFORM-103-FILES.zip
+ZIP SHA-256: 18b4fbf42c13c37a2991c803c54f613b5eb39aebea277142a5309f71536c4dae
+Archive entry count (files; directories excluded): 103
+ZIP integrity: verified (all CRC checks passed)
+Required migration: backend/migrations/versions/39ab6d12c081_add_layout_and_open_taxonomy_payloads.py
+Migration filenames:
+  32fbaa4fc790_initial_document_schema.py
+  39ab6d12c081_add_layout_and_open_taxonomy_payloads.py
+  8545fca265c8_normalize_report_ownership_and_analysis_.py
+  8a9c35d1e704_add_anatomical_and_document_status_dimensions.py
+  b702d6409a11_add_processing_diagnostics_classification_dimensions.py
+  d36182d2bfb8_add_general_ocr_requirement_flag.py
+  d9a3c10f6b42_add_lab_flag_and_field_confidence.py
+  e1049ab8c34d_expand_medical_document_categories.py
+  f4c2a7d19b60_add_structured_extraction_status.py
+  f6d1c92e4b31_add_page_image_coverage_diagnostics.py
+Alembic head: 39ab6d12c081
+Verification/test summary (from completed backend verification; not rerun for this packaging request):
+  compileall: passed
+  backend tests: 238 passed, 1 skipped (real Tesseract integration unavailable in the environment)
+  pip check: no broken requirements found
+  Alembic head: 39ab6d12c081
+
+Complete archived file paths (103):
+  backend/.env.example
+  backend/.gitignore
+  backend/COMPLETE_BACKEND_AUDIT.md
+  backend/LAYOUT_PLATFORM_UPGRADE_VERIFICATION_20261210.md
+  backend/README.md
+  backend/SAMPLE_PDF_VALIDATION_20261210.md
+  backend/UNIVERSAL_ARCHITECTURE_VERIFICATION_20261210.md
+  backend/alembic.ini
+  backend/app/__init__.py
+  backend/app/agents/__init__.py
+  backend/app/agents/context.py
+  backend/app/agents/orchestrator.py
+  backend/app/agents/provider.py
+  backend/app/api/__init__.py
+  backend/app/api/dependencies.py
+  backend/app/api/middleware.py
+  backend/app/api/routes/__init__.py
+  backend/app/api/routes/agent.py
+  backend/app/api/routes/documents.py
+  backend/app/api/routes/health.py
+  backend/app/core/__init__.py
+  backend/app/core/config.py
+  backend/app/core/exceptions.py
+  backend/app/core/logging.py
+  backend/app/database/__init__.py
+  backend/app/database/base.py
+  backend/app/database/migrations.py
+  backend/app/database/session.py
+  backend/app/main.py
+  backend/app/models/__init__.py
+  backend/app/models/analysis.py
+  backend/app/models/associations.py
+  backend/app/models/classification.py
+  backend/app/models/document.py
+  backend/app/models/finding.py
+  backend/app/models/page.py
+  backend/app/models/user.py
+  backend/app/schemas/__init__.py
+  backend/app/schemas/analysis.py
+  backend/app/schemas/common.py
+  backend/app/schemas/documents.py
+  backend/app/schemas/findings.py
+  backend/app/schemas/healthcare.py
+  backend/app/services/__init__.py
+  backend/app/services/classification_rules.py
+  backend/app/services/document_classifier.py
+  backend/app/services/document_families.py
+  backend/app/services/document_ingestion.py
+  backend/app/services/document_pipeline.py
+  backend/app/services/healthcare_service.py
+  backend/app/services/imaging_detector.py
+  backend/app/services/imaging_terminology.py
+  backend/app/services/lab_terminology.py
+  backend/app/services/layout_understanding.py
+  backend/app/services/ocr_service.py
+  backend/app/services/pdf_service.py
+  backend/app/services/radiology_extractor.py
+  backend/app/services/report_summarization_service.py
+  backend/app/services/status_aggregation.py
+  backend/app/services/understanding_models.py
+  backend/migrations/__init__.py
+  backend/migrations/env.py
+  backend/migrations/script.py.mako
+  backend/migrations/versions/32fbaa4fc790_initial_document_schema.py
+  backend/migrations/versions/39ab6d12c081_add_layout_and_open_taxonomy_payloads.py
+  backend/migrations/versions/8545fca265c8_normalize_report_ownership_and_analysis_.py
+  backend/migrations/versions/8a9c35d1e704_add_anatomical_and_document_status_dimensions.py
+  backend/migrations/versions/__init__.py
+  backend/migrations/versions/b702d6409a11_add_processing_diagnostics_classification_dimensions.py
+  backend/migrations/versions/d36182d2bfb8_add_general_ocr_requirement_flag.py
+  backend/migrations/versions/d9a3c10f6b42_add_lab_flag_and_field_confidence.py
+  backend/migrations/versions/e1049ab8c34d_expand_medical_document_categories.py
+  backend/migrations/versions/f4c2a7d19b60_add_structured_extraction_status.py
+  backend/migrations/versions/f6d1c92e4b31_add_page_image_coverage_diagnostics.py
+  backend/pytest.ini
+  backend/requirements.txt
+  backend/tests/fixtures/sample_pdfs/CBC-test-report-format-example-sample-template-Drlogy-lab-report.pdf
+  backend/tests/fixtures/sample_pdfs/CT-Sinus-Without-Contrast.pdf
+  backend/tests/fixtures/sample_pdfs/Multiple-X-Ray.pdf
+  backend/tests/fixtures/sample_pdfs/PK0002.pdf
+  backend/tests/fixtures/sample_pdfs/SHA256SUMS
+  backend/tests/fixtures/sample_pdfs/Z615.pdf
+  backend/tests/fixtures/sample_pdfs/sterling-accuris-pathology-sample-report-unlocked.pdf
+  backend/tests/test_agent.py
+  backend/tests/test_api_documents.py
+  backend/tests/test_api_limits.py
+  backend/tests/test_api_upgrade_features.py
+  backend/tests/test_document_classifier.py
+  backend/tests/test_document_ingestion.py
+  backend/tests/test_extraction_status.py
+  backend/tests/test_health.py
+  backend/tests/test_healthcare_service.py
+  backend/tests/test_imaging_classification.py
+  backend/tests/test_migrations.py
+  backend/tests/test_models_schemas.py
+  backend/tests/test_ocr_runtime.py
+  backend/tests/test_openai_provider.py
+  backend/tests/test_pdf_diagnostics.py
+  backend/tests/test_pdf_service.py
+  backend/tests/test_processing_registries.py
+  backend/tests/test_radiology_extractor.py
+  backend/tests/test_sample_pdf_regressions.py
+  backend/tests/test_universal_understanding_layers.py
+
+Per-file SHA-256 and uncompressed size in bytes:
+  32aeb731321afdddc6c7b9470484a170e85bee131e14df0b7ccbddd6a799f79a         843  backend/.env.example
+  2081b24213958fcb092bbff19754f4b9f0219b24d55ad883644a4a3d9dd6f060         208  backend/.gitignore
+  25b54c103e8b74eab26db403964cce6060b38753415079eb406eff4141e5bab3       11872  backend/COMPLETE_BACKEND_AUDIT.md
+  06450bfd28f82ee3ca365255b2c574ed2bc7b3130f40e0230a7f3d39a161c1ff        9829  backend/LAYOUT_PLATFORM_UPGRADE_VERIFICATION_20261210.md
+  ec401eaf0771724a49863e25078ec6c71d562c43982b99a86f69ad5517602768       16306  backend/README.md
+  fca35325267eea5460d3c8803d43adc20869d227deb43a942fe73a05d34d4b10        6144  backend/SAMPLE_PDF_VALIDATION_20261210.md
+  607c5239c9c009703bbcaac848d5e6bfbe678526b2a9943c59957a45ce2e9169       18016  backend/UNIVERSAL_ARCHITECTURE_VERIFICATION_20261210.md
+  d6f4fdd009f30b4458aa60f4cb9b52b27c4886c8a0de3badce8f9640798d5546         608  backend/alembic.ini
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/app/__init__.py
+  db2878eed2c682b9cf3762e0fbee3e1e53b3548dbb5569e85ea15b590a5957bd          52  backend/app/agents/__init__.py
+  5295b9cb3d2729557892e7577ddd638b576d9ab16adf1f2801b351064805b59f        6644  backend/app/agents/context.py
+  9f42d8c5408074b0dbe7f76eecae9dbbec69ca5e4fa6c9af3904ff19db527a34        5501  backend/app/agents/orchestrator.py
+  588df73950d1dd05354cc4ec47e670ac0f1e1ea502b653e59f475df70008c0a3        3245  backend/app/agents/provider.py
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/app/api/__init__.py
+  95d40f6f1cca5d891c7b1367af840a69b4ec050bd133da28b5c416d6c3c70a7a         655  backend/app/api/dependencies.py
+  5b18f362e67c2db1a2eb43225d527b80a9487a8257477c220dce8cf936049c64        3913  backend/app/api/middleware.py
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/app/api/routes/__init__.py
+  8892a7870c4221b8cfd71ed9fad8a1f969a3a4b162e89240da2f4276e870fb26         975  backend/app/api/routes/agent.py
+  1c9ad305e77b4b4be08bc5e3ccf6b9fe39983312d3bf507db598c9537e8a2c1f       23549  backend/app/api/routes/documents.py
+  88cfac7694ca8601ba8ed0c5f6cf50ee532a001e54d65d57d775085ec3107899         615  backend/app/api/routes/health.py
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/app/core/__init__.py
+  3abf844bd15f6075bb7e16204ac4970b70cab0fbc51ddf7a7ba3f13718b0a69f        2179  backend/app/core/config.py
+  cc911243768e15f27e06f1c19f35ae9ee36021a23846962f5a72b8507a1cb909        2329  backend/app/core/exceptions.py
+  c70d19f3e0bc4e2ddb835ca93fd5da0782e46d270331d02c9535b25ef32d11e8         408  backend/app/core/logging.py
+  296ab040cb8ab256655f66791c5e03d8eb8ead5471a3a7017eda22c2aa0ce2f4         416  backend/app/database/__init__.py
+  eadf07543cebc9c4abe4f73a91746bb4cb7783a866053aff5d075bdc3fb56e5c         140  backend/app/database/base.py
+  3c19ce40e27a6555a5f5aa9e4741e7572226b560ef21ec6942dfc998181469ac         793  backend/app/database/migrations.py
+  2098007e501720f0cb10dbac348bf5cbf67cbd40a0fc8df38ee597c980caadaa        3142  backend/app/database/session.py
+  ec32e3fbf8153db611ff1268ed8e901efcf476a5716c004417d8cc14840e2a1c        6479  backend/app/main.py
+  24f341329ce30eaffe05ab4fa0b2e92a32b094ed6c68581a37271ef0dc5f654c         731  backend/app/models/__init__.py
+  2a0dc1a158cf32ec74dbc40affee01b3aed5fd54fac1c5959b7cb6f2ea22db14        4457  backend/app/models/analysis.py
+  c4f47e0bfc12c6da52d784e9eabb8e361a9359c73acf39ab6dfb58a8e6256f4b         842  backend/app/models/associations.py
+  509a8dacc5ca1962687d96338b920fc7833fe6def4a7570ccfbe9c95d756dcdc        4417  backend/app/models/classification.py
+  1b2a98da39e9a31eef8ad3fe45545dc22346b86b62a711c973b8405087e12b2a        3799  backend/app/models/document.py
+  64c72be92673a65a5f2fd569686504ba018c3f7368eb1c2964ba4c89f9aa7bce        2514  backend/app/models/finding.py
+  160d5446dd46a8c84480919af7d88d1ab4583a13591fedcec44c44bdbcf335ed        2952  backend/app/models/page.py
+  bd0b0fbcdfc83bab7561319a2641f6ec1e96827c72d36652b055d7cc0ff79b18        1127  backend/app/models/user.py
+  138a0ae9d67ea67fe774629184ea394917fe652022a78552264302989a1ef7a8        1937  backend/app/schemas/__init__.py
+  83945ce0e7e8acccf2b48a9fe459a8ff05f6a163451077d5d6214a022a294c9d        3952  backend/app/schemas/analysis.py
+  e1a12a739c4b8dc613e249fd8c9759fa148c11c18092b8340cc3991b8657f658         966  backend/app/schemas/common.py
+  2aaf0340c93af28fbbf4de4b3cad7c474f1500ef42621fe7bf3aa725fea03709       13220  backend/app/schemas/documents.py
+  15b254105c6c4695971f9f638f6ce37f7a5dc088ae339cb55e7effbd34495181        1278  backend/app/schemas/findings.py
+  717c5b3ce0ed8badd6059b8cdce5e4d3b41fe4e5ae138f919d019f2bd63ed6b3        1518  backend/app/schemas/healthcare.py
+  01ed19b0a7ed3c758bb44a05f478bd108da27603ab546c71e7656aa81919e15b          70  backend/app/services/__init__.py
+  be8db9d22150ba0e09183ba0103d675c34c577bb520b422c0c1024d288faba6d       11263  backend/app/services/classification_rules.py
+  a11a02229ea850a8722aa8f8cc53d530d72784033f9052e8c833a8779af4bf02       22429  backend/app/services/document_classifier.py
+  9e8a93cf919044cb5588eed7fe1880bf43e2e314962510089556634c2c1a20e7        3601  backend/app/services/document_families.py
+  93cf419818e205bcb0b3d72b4b6b900281ce872323aa1b0c46431d6c620e8dae        6993  backend/app/services/document_ingestion.py
+  b6b6f97f895598d57b27b115ccc281d613b8acca0d954dd3afc70cf8f3af09ea        4055  backend/app/services/document_pipeline.py
+  87f92cb16912afb1725391388594e66802c3eb8227fe500e984df9b8790b8074       13814  backend/app/services/healthcare_service.py
+  27f180c5528697e6da268cbf76d18a1fdd8f52a0cd8a73bab28454be6786e515        9386  backend/app/services/imaging_detector.py
+  b64a425c8cf384e9a811b9932bccf8afaf0ed3936e09657dc455c7de975d479d        5589  backend/app/services/imaging_terminology.py
+  ac48c835725fff992d89cb24a553d8e4d0c15a2c3acd68d707a77d6a5018c364        2862  backend/app/services/lab_terminology.py
+  3375d4bf3bef0ba79e1ddd8424cacbfdd3cfe583a66fa19e587179152df9b5cd        9488  backend/app/services/layout_understanding.py
+  20ca71e1ee7580a9669909272f3d7b8748a49d1d3bf5c00138d8a2e6e762cc09       12950  backend/app/services/ocr_service.py
+  805340ca706e5a3e5d649d47616dc0d3881c2c420de9c6cb69fd7540a4d50c59       21915  backend/app/services/pdf_service.py
+  14d06574a5336f4ed773043b3d29d3d4b8ca9e57d96d06e4f6679c77cd2c84bd        7389  backend/app/services/radiology_extractor.py
+  322694a3386f38753bad947cabc93d3997dd09e7e4e38ebb5d172a789c936d83        4539  backend/app/services/report_summarization_service.py
+  8a8cff40b055b7f32102e8f706a37bbe75bf21d6c021894158fa31f766c9efd2        1290  backend/app/services/status_aggregation.py
+  145392f567acf12438c7533bfca20144fb663b9370fc0b0923248b3700997127        2622  backend/app/services/understanding_models.py
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/migrations/__init__.py
+  5ed4abff23e2fdeeaf8cd5b4fa28dbd5c52615f1ea80b86216df151b6ebc2c07        2599  backend/migrations/env.py
+  e8a1cdcdf5d8766be3c6db5a5cbc0a0362216fa5a52f5c6ccdd8439e6c5edb9f         689  backend/migrations/script.py.mako
+  91f74ce0871cc5522cea17a84ec2b2e1dce97c9e7a693714d28dd1094f901eda        5480  backend/migrations/versions/32fbaa4fc790_initial_document_schema.py
+  8a27e4e7754addebdca4891068df431a0ab8f409d2efe243603d230e2e9134b9        1872  backend/migrations/versions/39ab6d12c081_add_layout_and_open_taxonomy_payloads.py
+  408f14bd0eb4e0ffbb34f5bf1eabfdda007979fb1a65ac31b7ac7261862b028e       26210  backend/migrations/versions/8545fca265c8_normalize_report_ownership_and_analysis_.py
+  814a36794e2c972416cebaaadc6cc8470a662e9f51dcf850c1aa36a600896273        1583  backend/migrations/versions/8a9c35d1e704_add_anatomical_and_document_status_dimensions.py
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  backend/migrations/versions/__init__.py
+  bd8aaac57ac4cd8d8aa22dc17b0e7fd41617f45e4ab887572540b2b5f53dec80        6751  backend/migrations/versions/b702d6409a11_add_processing_diagnostics_classification_dimensions.py
+  52ec999e1b0b79691c821f73a7ab8c4d3119c915426733728cc056cde300b5b2        1167  backend/migrations/versions/d36182d2bfb8_add_general_ocr_requirement_flag.py
+  0b2de3a987255547723b7219b10493c46cf29b01d66a3f2daefbd27db5a3c96d        1571  backend/migrations/versions/d9a3c10f6b42_add_lab_flag_and_field_confidence.py
+  c1e3e679cb54976d6ac3c11e7c58e5e37f276ebdfcfb80d0076ad8c6ee78867d        2591  backend/migrations/versions/e1049ab8c34d_expand_medical_document_categories.py
+  df714e1a3d1901a3d59e51690a9de894ec63e69cdb76693b99bd52685f423ddb        1756  backend/migrations/versions/f4c2a7d19b60_add_structured_extraction_status.py
+  1c8a41cb15af96dc8b9eadfdeb409f438cfd0b29383503155fc6e0f91d02cc55        1374  backend/migrations/versions/f6d1c92e4b31_add_page_image_coverage_diagnostics.py
+  da9808d584f4d7bf9f89efb0e294727a7abd06903d9ae8fbc45f5dd93c59b684          75  backend/pytest.ini
+  2e2a9b53b02a31ffec4785955600f17710d3c09409eecbd41adea1fe5366f6ff         301  backend/requirements.txt
+  77ea441d2a63ba756791e6d1ab6b2cd0bf588b55c55446fd92901384ab6a381b       70777  backend/tests/fixtures/sample_pdfs/CBC-test-report-format-example-sample-template-Drlogy-lab-report.pdf
+  f492de4c950aa72d749fba822d5fece6e5209e6cea734e186bd1c09c2862dd2f      427043  backend/tests/fixtures/sample_pdfs/CT-Sinus-Without-Contrast.pdf
+  daeeec88b7634fcfee956fb76c9d42898ca0575f0ff0980444db4d0d09942e16      447377  backend/tests/fixtures/sample_pdfs/Multiple-X-Ray.pdf
+  5459c2d6b1475ff5fb39377e4cc96cb7895b47d96e820e32ac48c63c0271aa55      155185  backend/tests/fixtures/sample_pdfs/PK0002.pdf
+  9692c1e5ce5ffaa51076998dcded6b6390d6222011007720a08d520e409a2ad8         798  backend/tests/fixtures/sample_pdfs/SHA256SUMS
+  444ac90f3c0f16d02423b5e03159d96b518c98031a7b1ac438407f5e33368dbe      412434  backend/tests/fixtures/sample_pdfs/Z615.pdf
+  628ecd64150df0027c57997519802bac9ccd25d9a4d734e935e45e0ba79ee9ca     6908257  backend/tests/fixtures/sample_pdfs/sterling-accuris-pathology-sample-report-unlocked.pdf
+  94219cccdddff44b2c41dfe000b8330761d7383592fd530edb31ee70b7c6d7dd        9204  backend/tests/test_agent.py
+  71b4b3e3dad6b8042cbe5253e2b590aa5f18f1f71b2789bfdee140d0a608d55a       25482  backend/tests/test_api_documents.py
+  0f92264fa07c084c120354d80a356e9d7d832a0ef7516c2feb949c438a0ba689        3396  backend/tests/test_api_limits.py
+  360e0b533c461032670c33b24de7e51bb303807d21d318fc3fd4c005efdf89c2       16595  backend/tests/test_api_upgrade_features.py
+  b4c40a93d982f2fe8ca239ad623006a7181760e5e92801309e9d3b549bdc1922        4853  backend/tests/test_document_classifier.py
+  5657d769d54faf240dbda308570addefdbff46504135162d807200393a104f46        3305  backend/tests/test_document_ingestion.py
+  7194cb16fbb3766593d0dea97f81542897fb66069139e08e7ef6a80b8fb559ff        3805  backend/tests/test_extraction_status.py
+  5a44f9ecfac04ceede4a18dfaf8ea24ea651bbc004ce0995ce5261f016a5bdda         701  backend/tests/test_health.py
+  77c716f6b2df141dcdfb0970e16d94c4e2cf58026d76df0560040d6486940619       11169  backend/tests/test_healthcare_service.py
+  4096f26601968123f78ed929949c5b446765963cb407c633fa176d1d4bc91527       15095  backend/tests/test_imaging_classification.py
+  9986bf9c3a43d0a7f75e89bd7c7403cfe92f44b9692ad235d2edad9b23838271       24308  backend/tests/test_migrations.py
+  7e7e064101ff55b53dba331e2f3459e1e647e78e3d59184ff698fbf4aaab74f5        4708  backend/tests/test_models_schemas.py
+  6ba3a94a2f2582579984b4fe5b79b3498dd975c56ef66325c47fb8648aeb5f20        6174  backend/tests/test_ocr_runtime.py
+  a6bc190c9efb605460edd88cc5e9d2becd1b3b8c6f6e776e2a0e2727854fb269        7331  backend/tests/test_openai_provider.py
+  b3260ab4b3c66a85840b4a8749600f9143ad50b5065cb3c34b6c43251f72993c       19046  backend/tests/test_pdf_diagnostics.py
+  57751c88c6d6ff12883e5cb90035ac0c4ee8833148486ddf69aa03c690123a44       11736  backend/tests/test_pdf_service.py
+  b57298055a5187807af5cd72c31e799c6e6ab0401626683f4248719dd9c7847f        3982  backend/tests/test_processing_registries.py
+  6cd8bfd90f2c33cf5deb04de34acc98be5172d475da9a84fe47671b1a5cddac0        7419  backend/tests/test_radiology_extractor.py
+  821727eaad7436460b1f139c060f3adf9f1abf46cd41a292e8bca9c2c4003ed7        1935  backend/tests/test_sample_pdf_regressions.py
+  33293ac244139a74987c5eb13409ef0febe876cb076554f2a4a4c457bd620633        9038  backend/tests/test_universal_understanding_layers.py
