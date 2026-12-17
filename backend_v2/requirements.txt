@@ -1,0 +1,16 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+alembic
+psycopg[binary]
+python-multipart
+pymupdf
+pillow
+httpx
+python-dotenv
+pytest
+pytest-asyncio
+
